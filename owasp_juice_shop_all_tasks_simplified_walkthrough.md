@@ -58,7 +58,7 @@ A beginner-friendly guide to solving every task in `JUICE-SHOP-TASKS.txt`. Each 
   * **Why it works:** Validation checks run out of order or only on certain events, letting mismatched passwords slip through on submission.
 
 * **Web3 Sandbox**
-  * **Where to go:** `/#/web3` route (or search `main.js` for `web3`).
+  * **Where to go:** `/#/web3-sandbox` route (or search `main.js` for `web3`).
   * **What to do:** Navigate to the Web3 sandbox route and open the smart-contract playground.
   * **Why it works:** An experimental Web3 sandbox view was left reachable in the client routes.
 
